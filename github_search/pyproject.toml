@@ -1,0 +1,15 @@
+[project]
+name = "github-emerging-tech-monitor"
+version = "0.1.0"
+description = "Scripted candidate collection for emerging GitHub repositories."
+requires-python = ">=3.11"
+dependencies = [
+    "psycopg[binary]>=3.2.0",
+]
+
+[project.scripts]
+github-monitor = "github_monitor.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,21 @@
+# Repositories to exclude from candidate collection and final review.
+# One owner/repo or GitHub URL per line. Lines beginning with # are ignored.
+
+pandas-dev/pandas
+ollama/ollama
+vllm-project/vllm
+hiyouga/LlamaFactory
+affaan-m/everything-claude-code
+ggml-org/llama.cpp
+google-gemini/gemini-cli
+langflow-ai/langflow
+openai/codex
+Significant-Gravitas/AutoGPT
+ZhuLinsen/daily_stock_analysis
+TauricResearch/TradingAgents
+shareAI-lab/learn-claude-code
+huggingface/transformers
+Snailclimb/JavaGuide
+supabase/supabase
+langchain-ai/langchain
+https://github.com/NVIDIA/TensorRT-LLM

@@ -1,0 +1,7 @@
+# One X username per line. Start with accounts you already trust.
+pmarca
+karpathy
+OpenAIDevs
+OpenAI
+AnthropicAI
+GoogleDeepMind

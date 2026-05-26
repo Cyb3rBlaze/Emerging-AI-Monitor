@@ -1,0 +1,38 @@
+lanes:
+  ai_agents:
+    terms:
+      - agent
+      - agents
+      - '"ai agent"'
+      - llm
+      - rag
+      - inference
+      - evals
+      - '"computer use"'
+    min_stars: 5
+
+  rag_retrieval:
+    terms:
+      - rag
+      - retrieval
+      - reranker
+      - embeddings
+      - '"semantic search"'
+    min_stars: 10
+
+  inference:
+    terms:
+      - inference
+      - serving
+      - vllm
+      - quantization
+      - '"openai compatible"'
+    min_stars: 10
+
+  tool_calling:
+    terms:
+      - '"tool calling"'
+      - '"function calling"'
+      - '"agent runtime"'
+      - '"multi-agent"'
+    min_stars: 5
